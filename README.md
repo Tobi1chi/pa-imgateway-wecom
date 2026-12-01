@@ -72,3 +72,7 @@ npm run test:integration
 ```
 
 测试使用回环地址上的假企微服务器。集成测试启动独立 DSH profile 和假网关，可用 `WECOM_DSH_BIN` 指定已安装的 DSH CLI 入口。两套测试均使用模拟凭证及本地附件，集成 profile 不加载模型。 [企微 Node.js SDK](https://github.com/WecomTeam/aibot-node-sdk)
+
+## 许可
+
+MIT，见 [LICENSE](LICENSE)。
